@@ -51,12 +51,15 @@ local function wrap_node(pos, nodename)
     return result
 end
 
+
+local drag = vector.new(1, 2, 1)
+
 local function spawn_unwrap_particles(pos)
     core.add_particlespawner({
         amount = 5,
         time = 0.1,
-        minpos = { x = pos.x - 0.5, y = pos.y + 0.5, z = pos.z - 0.5 },
-        maxpos = { x = pos.x + 0.5, y = pos.y + 1, z = pos.z + 0.5 },
+        minpos = { x = pos.x - 0.2, y = pos.y , z = pos.z - 0.2 },
+        maxpos = { x = pos.x + 0.2, y = pos.y + 0.2, z = pos.z + 0.2 },
         minvel = { x = -2, y = 2, z = -2 }, -- spread speed
         maxvel = { x = 2, y = 5, z = 2 },
         minacc = { x = 0, y = -0.3, z = 0 }, -- gravity effect
@@ -66,8 +69,16 @@ local function spawn_unwrap_particles(pos)
         minsize = 1,
         maxsize = 2,
         collisiondetection = false,
+        drag = drag,
         vertical = true,
-        texture = "heart.png", -- your confetti texture
+        texture = {
+            name = "heart.png", -- your confetti texture
+
+            scale_tween = {
+                {x = 0.4, y = 0.4},
+                {x = 1, y = 1},
+            },
+        },
         glow = 5,
     })
 end
