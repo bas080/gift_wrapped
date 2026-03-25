@@ -1,0 +1,10 @@
+{
+   "$author" : "bas080",
+   "dev_state" : "ACTIVELY_DEVELOPED",
+   "license" : "LGPL-2.1-only",
+   "media_license" : "CC0-1.0",
+   "name" : "gift_wrapped",
+   "short_description" : "Wrap nodes in gift wrapping and place a ribbon ontop to show you really care.",
+   "title" : "Gift Wrapped",
+   "type" : "MOD"
+}

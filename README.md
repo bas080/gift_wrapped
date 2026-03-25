@@ -9,3 +9,9 @@ Wrap nodes in gift wrapping and place a ribbon ontop to show you really care.
 - Wrapping will wrap the node you used it on.
 - Unwrapping will unwrap the node.
 - Shows heart **particles** when unwrapped.
+
+## Donate
+
+If you enjoy my work, you can support me here: [💖 Donate](https://liberapay.com/bas080)
+
+Thank you for helping me keep modding and sharing fun with everyone!
