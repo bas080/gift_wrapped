@@ -112,6 +112,7 @@ core.register_craft({
 core.register_node(modname .. ":gift_ribbon", {
     description = "Gift Ribbon",
     drawtype = "plantlike",
+    waving = 1,
     paramtype = "light",
     paramtype2 = "degrotate",
     tiles = { "gift_wrapped_ribbon_tied.png" },
