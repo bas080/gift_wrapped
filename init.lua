@@ -51,14 +51,13 @@ local function wrap_node(pos, nodename)
     return result
 end
 
-
 local drag = vector.new(1, 2, 1)
 
 local function spawn_unwrap_particles(pos)
     core.add_particlespawner({
         amount = 5,
         time = 0.1,
-        minpos = { x = pos.x - 0.2, y = pos.y , z = pos.z - 0.2 },
+        minpos = { x = pos.x - 0.2, y = pos.y, z = pos.z - 0.2 },
         maxpos = { x = pos.x + 0.2, y = pos.y + 0.2, z = pos.z + 0.2 },
         minvel = { x = -2, y = 2, z = -2 }, -- spread speed
         maxvel = { x = 2, y = 5, z = 2 },
@@ -75,8 +74,8 @@ local function spawn_unwrap_particles(pos)
             name = "heart.png", -- your confetti texture
 
             scale_tween = {
-                {x = 0.4, y = 0.4},
-                {x = 1, y = 1},
+                { x = 0.4, y = 0.4 },
+                { x = 1, y = 1 },
             },
         },
         glow = 5,
